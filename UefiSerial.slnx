@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+  </Configurations>
+  <Project Path="Application/Application.vcxproj" Id="9399B48F-2889-49B0-B713-30D881439472" DefaultStartup="true" />
+  <Project Path="UefiSerial/UefiSerial.vcxproj" Id="1D3EB9CE-3BE3-42AC-8039-EDECB3FC3FDE" />
+</Solution>

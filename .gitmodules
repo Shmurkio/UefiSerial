@@ -1,0 +1,3 @@
+[submodule "VsEdk2"]
+	path = VsEdk2
+	url = https://github.com/Shmurkio/VsEdk2.git
